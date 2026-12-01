@@ -1,0 +1,11 @@
+# Preserve the archived scientific source bytes across platforms.
+.gitattributes text eol=lf
+.gitignore text eol=lf
+examples/*.py -text
+*.json text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.yml text eol=lf
+run_examples.py text eol=lf
+tools/*.py text eol=lf
+tests/*.py text eol=lf

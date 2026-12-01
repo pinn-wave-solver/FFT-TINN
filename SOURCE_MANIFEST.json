@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "sources": [
+    {
+      "path": "examples/example1_schrodinger.py",
+      "sha256": "2d5809265b999dc883d4855be55021b8dbdf1dfffedea12182f67538b0845e9b"
+    },
+    {
+      "path": "examples/example2_wave2d.py",
+      "sha256": "abd8997da995fda1ffb9eaaf2d068516d5a6025b7b2294ce4406fa6cea8f0f5c"
+    },
+    {
+      "path": "examples/example3_dvwe_dispersion.py",
+      "sha256": "01f63fbc3540315e457378863bb61faf315997f43cf9b158dc7d125355918270"
+    }
+  ]
+}

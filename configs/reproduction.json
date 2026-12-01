@@ -1,0 +1,69 @@
+{
+  "common": {
+    "ADAM_EPOCH": "2000",
+    "LM_EPOCH": "1000",
+    "USE_LM": "1",
+    "LR": "2e-3",
+    "N_COLL": "5000",
+    "N_IC": "600",
+    "N_BC": "400",
+    "N_DATA": "2000",
+    "DATA_WEIGHT": "0",
+    "ADAM_RES_WEIGHT": "1.0",
+    "KT": "8",
+    "KS": "8",
+    "LEG_DEGREE": "5",
+    "TIME_MAX_FREQ": "100.0",
+    "SPACE_MAX_FREQ": "50.0",
+    "GATE_L1": "1e-7",
+    "FFT_GATE_LOGIT": "2.0",
+    "PRESET_GATE_LOGIT": "-1.5",
+    "BASE_GATE_LOGIT": "-1.0",
+    "TRAIN_SEED": "4",
+    "PRINT_INTERVAL": "100",
+    "FFT_IC_GRID_2D": "256",
+    "FFT_ZERO_PAD_FACTOR_2D": "4",
+    "FFT_TOP_MODES": "2",
+    "FFT_REFINE_POINTS": "8192",
+    "FFT_REFINE_STEPS": "15",
+    "FFT_REFINE_LEVELS": "4",
+    "FFT_REFINE_RADIUS_BINS": "2.0",
+    "MPLBACKEND": "Agg",
+    "XLA_PYTHON_CLIENT_PREALLOCATE": "false",
+    "PYTHONDONTWRITEBYTECODE": "1"
+  },
+  "examples": {
+    "1": {
+      "name": "schrodinger",
+      "script": "examples/example1_schrodinger.py",
+      "environment": {"PROBLEM": "sch", "M": "8"},
+      "optimized_parameters": 1963,
+      "plot_time": 0.5,
+      "reference_relative_l2": 3.261660454442709e-6,
+      "reference_absolute_linf": 1.2585955537281175e-5
+    },
+    "2": {
+      "name": "wave2d",
+      "script": "examples/example2_wave2d.py",
+      "environment": {
+        "PROBLEM": "wave2d",
+        "WAVE2D_KX": "12",
+        "WAVE2D_KY": "14",
+        "WAVE2D_AMPLITUDE_Y": "0.5"
+      },
+      "optimized_parameters": 1923,
+      "plot_time": 0.5,
+      "reference_relative_l2": 2.219972245723058e-5,
+      "reference_absolute_linf": 4.8184801531167554e-5
+    },
+    "3": {
+      "name": "dvwe_dispersion",
+      "script": "examples/example3_dvwe_dispersion.py",
+      "environment": {"PROBLEM": "dvwe42", "DVWE_FREQ_MULTIPLIER": "6"},
+      "optimized_parameters": 1923,
+      "plot_time": 0.25,
+      "reference_relative_l2": 9.710962024892533e-8,
+      "reference_absolute_linf": 2.203329156902356e-7
+    }
+  }
+}
